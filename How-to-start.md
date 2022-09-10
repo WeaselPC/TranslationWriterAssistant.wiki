@@ -1,0 +1,2 @@
+Download the app from the [Release](https://github.com/AntheusMG/TranslationWriterAssistant/releases) page.
+Download the [Files](https://github.com/AntheusMG/TranslationWriterAssistant/archive/refs/heads/main.zip) of the game's translations.

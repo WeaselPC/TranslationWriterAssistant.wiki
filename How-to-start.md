@@ -10,5 +10,5 @@ Once it's downloaded, extract the app from the downloaded **zip** from the relea
 And open the correct version for your system (x32 or x64). If unsure, try x64, and if it doesn't work, use x32.
 
 After that, follow either:
-- [The easy way](https://github.com/AntheusMG/TranslationWriterAssistant/wiki/How-to-start-:-The-easy-Way)
-- [The efficient way](https://github.com/AntheusMG/TranslationWriterAssistant/wiki/How-to-start---The-efficient-way)
+- [The easy way](https://github.com/AntheusMG/TranslationWriterAssistant/wiki/The-easy-Way)
+- [The efficient way](https://github.com/AntheusMG/TranslationWriterAssistant/wiki/The-efficient-way)

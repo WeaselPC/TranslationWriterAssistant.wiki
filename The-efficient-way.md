@@ -17,7 +17,7 @@ Over time, your fork might be out-dated, so once in a while, go on the github pa
 
 You now have a continuously up to date version of the translation files!
 
-###Step 3 - Contributing and pull requests
+### Step 3 - Contributing and pull requests
 Once you have made good progress on the translation you are working on, you might want to transfer your files to the main branch, for it to appear in the games later. And this is where all this process is particularly handy, as you can do this without requiring communicating directly with me! Instead, go back on the github page for your fork, and click on "Contribute", followed by "Open Pull request"
 ![image](https://user-images.githubusercontent.com/34780657/194349736-7e7f8a05-d998-49cf-b0ee-e6ec14b9afce.png)
 

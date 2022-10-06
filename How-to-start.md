@@ -12,4 +12,4 @@ Repeat the extraction process with the downloaded **zip** from the translation f
 
 You can now go in the app, select "Load File" and go in the recently extracted folder, and open the language you wish to translate.
 
-If no translations are already in progress for that language, open EN, and on export, create a new folder for your language using "Save File As".
+If no translations are already in progress for that language, open EN, and on export, create a new folder & file for your language using "Save File As".

@@ -1,7 +1,7 @@
 There's two ways of working with the Translation Writer Assistant.
 
 
-Both will require you to download the translation app.
+Both will require you to download the [translation app](https://github.com/AntheusMG/TranslationWriterAssistant/releases/latest).
 
 Once it's downloaded, extract the app from the downloaded **zip** from the release page (_TranslationWriterAssist.vX.X.zip_)
 

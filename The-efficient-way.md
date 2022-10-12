@@ -1,5 +1,7 @@
 Follow the steps in [How to start](https://github.com/AntheusMG/TranslationWriterAssistant/wiki/How-to-start).
 
+The furthest steps will require you to have a github account, if you do not have one, make one at [there](https:://github.com/signup).
+
 If you do not have any, download and install a Git GUI app, like for example [GitHub Desktop](https://desktop.github.com/), that we will be using for this demo. 
 However, any Git GUI (or git command line) will work for this process.
 Once the app is downloaded, open it, and sign in.
